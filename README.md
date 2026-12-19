@@ -71,3 +71,7 @@ Deploy using the Cloudflare Pages dashboard or CLI with the following settings:
   - `NODE_VERSION`: `22` (or `24`)
 
 Security headers, strict Content Security Policy directives, and cache control rules are configured via `public/_headers` and deployed directly to Cloudflare Pages.
+
+## License
+
+[MIT](LICENSE). Icons and bundled components have their own licenses: see [third-party notices](THIRD_PARTY_NOTICES.md).
